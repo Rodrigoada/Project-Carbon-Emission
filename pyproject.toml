@@ -1,0 +1,21 @@
+[project]
+name = "project-carbon-emission"
+version = "0.1.0"
+description = "Analysis of the relationship between greenhouse gas emissions intensity and financial performance of French companies"
+readme = "README.md"
+authors = [
+    { name = "Rodrigo Albuquerque de Almeida" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.2",
+    ]
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+]

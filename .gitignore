@@ -1,0 +1,24 @@
+Python-generated files
+
+pycache/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+
+Virtual environments
+
+.venv/
+
+Jupyter Notebook temporary files
+
+.ipynb_checkpoints/
+
+Operating system files
+
+.DS_Store
+Thumbs.db
+
+# Dataset files (download separately)
+data/
