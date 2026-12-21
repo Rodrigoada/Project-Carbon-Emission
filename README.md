@@ -148,5 +148,7 @@ The repository is public and can be accessed without a GitHub account.
 ## 10. Project Author
 
 Rodrigo Albuquerque de Almeida
+
 MScT Complex Systems Engineering - track Environmental Engineering
+
 École Centrale Méditerranée
